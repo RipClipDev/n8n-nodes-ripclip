@@ -109,6 +109,14 @@ Times in the output are ISO 8601 in UTC. An error from RipClip shows its own mes
 
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 - [RipClip](https://ripclip.org) and its [support page](https://ripclip.org/support)
+- [RipClip's developer API](https://ripclip.org/developers), which this node calls
+- Workflows the node fits: [clip Twitch streams automatically](https://ripclip.org/clip-twitch-streams-automatically),
+  [Twitch VOD to TikTok](https://ripclip.org/twitch-vod-to-tiktok), [Kick stream to TikTok](https://ripclip.org/kick-stream-to-tiktok),
+  [schedule TikTok posts](https://ripclip.org/how-to-schedule-tiktok-posts),
+  [schedule YouTube Shorts](https://ripclip.org/how-to-schedule-youtube-shorts),
+  [Bluesky video scheduler](https://ripclip.org/bluesky-video-scheduler) and
+  [a streamer's content workflow](https://ripclip.org/streamer-content-workflow)
+- The same automations in Make: [RipClip for Make](https://ripclip.org/make-integration)
 - Questions about this node: support@ripclip.org
 
 The code is MIT licensed. The RipClip name and logo are trademarks of RipClip and are not covered by that licence.
