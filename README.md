@@ -48,9 +48,9 @@ run in the editor shows the newest clip or job as a sample.
 | Post | **Create Draft** | Saves a post for a clip as a draft. Nothing is scheduled or published until you do it in RipClip. |
 | Job | **Get** | Returns a job's status and, once it is done, its clips (or the video an import made). |
 
-**Import** takes a Kick or Twitch link, an Apple Podcasts episode, a Google Drive, Dropbox or OneDrive share link, or a
-direct link to a video file. Turn on **I Have the Rights to This Video**: RipClip only imports a video you own or have
-permission to use. To import and clip in one step, set **Also Find Clips: Max HU** (the most HU to spend, about 1 HU a
+**Import** takes a Kick, Twitch, YouTube, TikTok or X link, an Apple Podcasts episode, a Google Drive, Dropbox or
+OneDrive share link, or a direct link to a video file. Turn on **I Have the Rights to This Video**: RipClip only imports
+a video you own or have permission to use. To import and clip in one step, set **Also Find Clips: Max HU** (the most HU to spend, about 1 HU a
 minute of video; 0 imports only) and the number of clips. When the import is done, **Get Job** on its `job_id` starts
 the clips and returns the clip job as `next_job_id`; get that job for the clips. This needs a key with the generate
 permission.
@@ -73,7 +73,7 @@ The RipClip node can also be used as a tool by an n8n AI Agent.
 You need a RipClip account ([sign up free](https://ripclip.org)). Finding clips with the API needs Horizon Units on
 your plan.
 
-1. In RipClip, open **Account > Connect to AI**.
+1. In RipClip, click **Developers** in the top bar.
 2. In the key form, enter a **Key name** (for example "n8n") and a **Monthly HU limit**, and keep all four
    **Permissions** ticked: read, import, generate, and edit clips and save post drafts.
 3. Select **Create key** and copy the key. RipClip shows it once.
@@ -123,6 +123,8 @@ The code is MIT licensed. The RipClip name and logo are trademarks of RipClip an
 
 ## Version history
 
+- **0.2.1**: Import's help names every link it takes (Kick, Twitch, YouTube, TikTok and X), and the API key is
+  created under Developers in RipClip's top bar.
 - **0.2.0**: Import can also clip the video (Also Find Clips: Max HU; Get Job shows `next_job_id`), and a new Clip
   operation, Combine, joins clips into one video.
 - **0.1.1**: the same code as 0.1.0, published from GitHub Actions with npm provenance.

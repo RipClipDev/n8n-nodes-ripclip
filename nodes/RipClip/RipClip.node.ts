@@ -145,7 +145,7 @@ export class RipClip implements INodeType {
 				default: '',
 				placeholder: 'https://kick.com/video/...',
 				description:
-					'A Kick or Twitch link, an Apple Podcasts episode, a Google Drive, Dropbox or OneDrive share link, or a direct link to a video file',
+					'A Kick, Twitch, YouTube, TikTok or X link, an Apple Podcasts episode, a Google Drive, Dropbox or OneDrive share link, or a direct link to a video file',
 				displayOptions: { show: { resource: ['video'], operation: ['import'] } },
 			},
 			{

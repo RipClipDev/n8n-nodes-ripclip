@@ -28,7 +28,7 @@ export class RipClipApi implements ICredentialType {
 			required: true,
 			placeholder: 'rc_live_...',
 			description:
-				'Create a key in RipClip on Account > Connect to AI. Keep all four permissions ticked. A key works for 90 days.',
+				'Create a key in RipClip under Developers in the top bar. Keep all four permissions ticked. A key works for 90 days.',
 		},
 	];
 

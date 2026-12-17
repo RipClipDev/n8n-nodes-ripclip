@@ -45,7 +45,7 @@ function failure(status: number, body: unknown): RipClipError {
 		data.error?.message ||
 		detail ||
 		(status === 401
-			? 'RipClip did not accept the API key. Create a new key on Account > Connect to AI.'
+			? 'RipClip did not accept the API key. Create a new key under Developers in the top bar.'
 			: `RipClip refused the request (${status}).`);
 	return new RipClipError(status, data.error?.code || 'error', message);
 }
